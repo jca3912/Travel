@@ -141,7 +141,9 @@ with Store(db) as st:
     mejores = {m["ext_id"] for m in report_mod._mejores(cfg, st)}
     check("verificado por encima del tope sale de 'mejores'", "100" not in mejores, str(mejores))
     check("el confirmado sigue", "200" in mejores, str(mejores))
-    check("el informe se genera", "<title>Piso Madrid 2027</title>" in report_mod.build(cfg, st))
+    html_inf = report_mod.build(cfg, st)
+    check("el informe se genera", "<title>Piso Madrid 2027</title>" in html_inf)
+    check("cada fila lleva la fecha de búsqueda", "<th>Buscado</th>" in html_inf and "24 nov" in html_inf)
 
     try:
         ingest(cfg, st, run("2026-11-26", [{"source": "booking", "checkin": "2027-06-07",

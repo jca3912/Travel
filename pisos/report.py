@@ -71,6 +71,10 @@ td.accion { width: 1%; text-align: right; }
 .desc-item .t { font-weight: 600; min-width: 0; overflow-wrap: anywhere; }
 .desc-item .m { font: .76rem/1.4 var(--mono); color: var(--ink-faint); }
 .estado-desc { font-size: .84rem; color: var(--ink-soft); }
+/* El contenedor con scroll debe ser el bloque de referencia del texto oculto;
+   si no, el span absoluto se escapa y ensancha la página en móvil. */
+.table-scroll { position: relative; }
+[hidden] { display: none !important; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 """
 
@@ -135,6 +139,8 @@ def _fila(cfg: Config, f: dict) -> str:
         extra.append(_e(f["room_name"]))
     nota = (f"{f['rating']:.1f}" if f["rating"] is not None else "—")
     opin = f"{f['reviews']} opiniones" if f["reviews"] else "sin opiniones: más riesgo"
+    visto = ("visto por primera vez ese día" if f["first_seen"] == f["run_date"]
+             else f"visto desde el {_f(f['first_seen'])}")
     return f"""<tr data-key="{_e(_clave(f))}" data-nombre="{_e(f['name'])}">
   <td class="dest-cell"><a href="{_e(f['url'])}" target="_blank" rel="noopener">{_e(f['name'])}</a>
     <span>{zona}</span></td>
@@ -144,6 +150,7 @@ def _fila(cfg: Config, f: dict) -> str:
   <td class="num">{_usd(f['total_usd'])}<span class="small">{_usd(f['total_usd'] / noches)}/noche</span></td>
   <td><span class="pill src">{_FUENTE[f['source']]}</span>
     <span class="small">{precio_tipo}{(' · ' + ' · '.join(extra)) if extra else ''}</span></td>
+  <td>{_f(f['run_date'])}<span class="small">{visto}</span></td>
   <td class="num">{nota}<span class="small">{opin}</span></td>
   <td class="accion"><button type="button" class="quitar" hidden>Descartar</button></td>
 </tr>"""
@@ -168,9 +175,10 @@ def _tabla_ventanas(cfg: Config, store: Store, mejores_por_ventana: dict) -> str
                 p, cuantos = mejores_por_ventana[(ci, co)]
                 top = " top" if p == minimo else ""
                 celdas.append(f"<td class='num{top}'>{_usd(p)}"
-                              f"<span class='small'>{cuantos} opción(es)</span></td>")
+                              f"<span class='small'>{cuantos} opción(es) · {_f(buscadas[(ci, co)])}</span></td>")
             else:
-                celdas.append("<td class='num vacio'>nada ≤ tope</td>")
+                celdas.append(f"<td class='num vacio'>nada ≤ tope"
+                              f"<span class='small'>{_f(buscadas[(ci, co)])}</span></td>")
         filas.append(f"<tr><td class='mes'>{_f(d.isoformat())}</td>{''.join(celdas)}</tr>")
     return (f"<div class='table-scroll'><table class='ventanas mensual'><thead><tr>"
             f"<th>Entrada</th>{cab}</tr></thead><tbody>{''.join(filas)}</tbody></table></div>")
@@ -203,7 +211,7 @@ def _eventos_html(store: Store, cfg: Config, hours: int) -> str:
   <span class="badge">{'Bajada de precio' if f['kind'] == 'bajada' else 'Nuevo'}</span>
   <div class="headline"><span class="dest"><a href="{_e(f['url'])}" target="_blank" rel="noopener">{_e(f['name'])}</a></span>
     <span class="price">{antes}{_usd(f['total_usd'])}</span></div>
-  <div class="meta">{_f(f['checkin'])} → {_f(f['checkout'])} · {noches} noches<span class="sep">|</span>{_zona(f)}<span class="sep">|</span>{_FUENTE[f['source']]} · {'precio para 3 verificado' if f['price_kind'] == 'verificado' else 'precio de búsqueda'}</div>
+  <div class="meta">{_f(f['checkin'])} → {_f(f['checkout'])} · {noches} noches<span class="sep">|</span>{_zona(f)}<span class="sep">|</span>{_FUENTE[f['source']]} · {'precio para 3 verificado' if f['price_kind'] == 'verificado' else 'precio de búsqueda'}<span class="sep">|</span>búsqueda del {_f(f['run_date'])}</div>
   <div class="why"><span class="pill {clase}">{texto}</span> {_e(f['dorm_reason'])}</div>
   <div class="acciones"><button type="button" class="quitar" hidden>Descartar</button></div>
 </div>""")
@@ -250,7 +258,7 @@ def build(cfg: Config, store: Store, *, hours: int = 26, standalone: bool = True
     filas = "\n".join(_fila(cfg, m) for m in mejores[:25])
     tabla = (f"""<div class="table-scroll"><table><thead><tr>
 <th>Vivienda</th><th>Dormitorios</th><th>Mejor ventana</th><th class="num">Total</th>
-<th>Fuente</th><th class="num">Nota</th><th><span class="sr">Acción</span></th></tr></thead><tbody>{filas}</tbody></table></div>"""
+<th>Fuente</th><th>Buscado</th><th class="num">Nota</th><th><span class="sr">Acción</span></th></tr></thead><tbody>{filas}</tbody></table></div>"""
              if mejores else
              '<div class="empty">Todavía nada dentro del tope que cumpla zona y dormitorios.</div>')
 
@@ -313,6 +321,7 @@ def build(cfg: Config, store: Store, *, hours: int = 26, standalone: bool = True
   </section>
   <section>
     <h2>Precio más bajo por fechas</h2>
+    <p class="estado-desc">Debajo de cada precio, la fecha en que se buscaron esas fechas por última vez.</p>
     {_tabla_ventanas(cfg, store, por_ventana)}
   </section>
   <section>
@@ -493,7 +502,7 @@ def _ultimos_por_ventana(cfg: Config, store: Store) -> list[dict]:
     filas = store.q(
         """
         SELECT o.*, l.name, l.district, l.km, l.rating, l.reviews, l.dorm_status,
-               l.dorm_reason, l.size_sqm, l.license
+               l.dorm_reason, l.size_sqm, l.license, l.first_seen
         FROM observations o
         JOIN listings l ON l.source=o.source AND l.ext_id=o.ext_id
         WHERE l.dorm_status != ? AND (l.km IS NULL OR l.km <= ?)

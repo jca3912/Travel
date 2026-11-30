@@ -103,7 +103,7 @@ def cmd_resumen(cfg, args) -> int:
         tipo = "Bajada" if e["kind"] == "bajada" else "Nuevo"
         prev = f" (antes {_usd(e['prev_usd'])})" if e["prev_usd"] else ""
         km = f", {e['km']:.1f} km de Sol" if e["km"] is not None else ""
-        lineas.append(f"- {tipo}: {e['name']} — {e['checkin']} a {e['checkout']} — "
+        lineas.append(f"- {tipo} (búsqueda del {e['run_date']}): {e['name']} — {e['checkin']} a {e['checkout']} — "
                       f"{_usd(e['total_usd'])}{prev}{km}"
                       f"{'' if e['price_kind'] == 'verificado' else ' (precio de búsqueda: sin verificar la unidad)'}"
                       f". Dormitorios: {e['dorm_status']} "
