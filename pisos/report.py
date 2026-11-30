@@ -496,13 +496,15 @@ SCRIPT = r"""
 def _ultimos_por_ventana(cfg: Config, store: Store) -> list[dict]:
     """Último precio conocido por (vivienda, ventana) dentro del tope.
 
-    Si hay precio verificado para 3 personas, manda sobre el de búsqueda
-    aunque sea más antiguo: el de búsqueda puede ser el de 2 personas.
+    Un piso ya verificado sólo se muestra con precio verificado, en cualquier
+    ventana: su precio de búsqueda puede ser el de otra unidad más pequeña del
+    mismo alojamiento o el de 2 personas (caso real: Apartamentos Adelfas,
+    2.228 $ en búsqueda; su unidad de 2 dormitorios, 4.298 $).
     """
     filas = store.q(
         """
         SELECT o.*, l.name, l.district, l.km, l.rating, l.reviews, l.dorm_status,
-               l.dorm_reason, l.size_sqm, l.license, l.first_seen
+               l.dorm_reason, l.size_sqm, l.license, l.first_seen, l.verified_at
         FROM observations o
         JOIN listings l ON l.source=o.source AND l.ext_id=o.ext_id
         WHERE l.dorm_status != ? AND (l.km IS NULL OR l.km <= ?)
@@ -513,9 +515,10 @@ def _ultimos_por_ventana(cfg: Config, store: Store) -> list[dict]:
     )
     ultimo: dict[tuple, dict] = {}
     for f in filas:
+        if f["verified_at"] and f["price_kind"] != "verificado":
+            continue    # ver docstring: verificado => sólo cuenta el precio verificado
         k = (f["source"], f["ext_id"], f["checkin"], f["checkout"])
-        if k not in ultimo or (f["price_kind"] == "verificado"
-                               and ultimo[k]["price_kind"] != "verificado"):
+        if k not in ultimo:
             ultimo[k] = dict(f)
     return [f for f in ultimo.values() if f["total_usd"] <= cfg.presupuesto_usd]
 

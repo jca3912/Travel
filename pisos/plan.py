@@ -108,37 +108,65 @@ def parametros(cfg: Config, v: Ventana) -> dict:
     }
 
 
-def candidatos_a_verificar(cfg: Config, store: Store) -> list[dict]:
-    """Viviendas de Booking aún sin verificar que podrían entrar en presupuesto.
+def candidatos_a_verificar(cfg: Config, store: Store, hoy: date | None = None) -> list[dict]:
+    """Viviendas de Booking que toca verificar hoy, por prioridad.
+
+    1. Las nunca verificadas que podrían entrar en presupuesto, con la ventana
+       de precio de búsqueda más bajo.
+    2. Las verificadas hace `reverificar_dias` o más, con la ventana que lleva
+       más tiempo sin verificar (las nunca verificadas primero). Como de un
+       piso verificado sólo cuenta el precio verificado, así se va teniendo
+       su precio real en más fechas. Se saltan las que la última vez salieron
+       muy por encima del tope (+25 %): no merece la pena gastar llamadas.
 
     Sólo Booking: es la única fuente con herramienta de tarifas por vivienda.
-    Para cada una se elige la ventana con el precio de búsqueda más bajo.
     """
-    rows = store.q(
+    hoy = hoy or date.today()
+    limite = (hoy - timedelta(days=cfg.reverificar_dias)).isoformat()
+    filas = store.q(
         """
-        SELECT l.ext_id, l.name, l.km, o.checkin, o.checkout, MIN(o.total_usd) p
-        FROM listings l JOIN observations o
-          ON o.source = l.source AND o.ext_id = l.ext_id AND o.price_kind = 'busqueda'
-        WHERE l.source = 'booking' AND l.verified_at IS NULL
-          AND l.dorm_status != ? AND (l.km IS NULL OR l.km <= ?)
+        SELECT l.ext_id, l.name, l.verified_at, o.checkin, o.checkout,
+               MIN(CASE WHEN o.price_kind = 'busqueda' THEN o.total_usd END) p_busq,
+               MAX(CASE WHEN o.price_kind = 'verificado' THEN o.run_date END) ult_verif
+        FROM listings l JOIN observations o ON o.source = l.source AND o.ext_id = l.ext_id
+        WHERE l.source = 'booking' AND l.dorm_status != ? AND (l.km IS NULL OR l.km <= ?)
           AND NOT EXISTS (SELECT 1 FROM rechazos r WHERE r.source = l.source AND r.ext_id = l.ext_id)
-        GROUP BY l.ext_id
-        HAVING p <= ?
-        ORDER BY p
-        LIMIT ?
+          AND (l.verified_at IS NULL OR l.verified_at <= ?)
+        GROUP BY l.ext_id, o.checkin, o.checkout
         """,
-        (DESCARTADO, cfg.km_max, cfg.presupuesto_usd * 1.10, cfg.verificaciones_max),
+        (DESCARTADO, cfg.km_max, limite),
     )
-    return [
-        {
-            "id": r["ext_id"],
-            "nombre": r["name"],
-            "checkin": r["checkin"],
-            "checkout": r["checkout"],
-            "precio_busqueda": round(r["p"], 2),
-        }
-        for r in rows
-    ]
+    ultimo_verif = {
+        r["ext_id"]: r["total_usd"] for r in store.q(
+            "SELECT ext_id, total_usd FROM observations o WHERE source='booking' "
+            "AND price_kind='verificado' AND run_date = (SELECT MAX(run_date) FROM observations "
+            "WHERE source='booking' AND ext_id=o.ext_id AND price_kind='verificado')")
+    }
+    por_piso: dict[str, list] = {}
+    for r in filas:
+        if r["p_busq"] is not None:     # sólo ventanas donde sabemos que hay disponibilidad
+            por_piso.setdefault(r["ext_id"], []).append(r)
+
+    cands = []
+    for ext, vs in por_piso.items():
+        nuevo = vs[0]["verified_at"] is None
+        if nuevo:
+            v = min(vs, key=lambda r: r["p_busq"])
+            if v["p_busq"] > cfg.presupuesto_usd * 1.10:
+                continue
+            prioridad = (0, v["p_busq"])
+        else:
+            if ultimo_verif.get(ext, 0) > cfg.presupuesto_usd * 1.25:
+                continue
+            v = min(vs, key=lambda r: (r["ult_verif"] or "", r["p_busq"]))
+            prioridad = (1, v["p_busq"])
+        cands.append((prioridad, {
+            "id": ext, "nombre": v["name"], "checkin": v["checkin"], "checkout": v["checkout"],
+            "precio_busqueda": round(v["p_busq"], 2),
+            "motivo": "nueva" if nuevo else "re-verificación semanal",
+        }))
+    cands.sort(key=lambda c: c[0])
+    return [c for _, c in cands[: cfg.verificaciones_max]]
 
 
 def plan_de_hoy(cfg: Config, store: Store, hoy: date) -> dict:
@@ -166,6 +194,7 @@ def plan_verificacion(cfg: Config, store: Store) -> dict:
             "tarifas": [
                 {"tool": "mcp__Booking_com__accommodations_room_search",
                  "nombre": c["nombre"], "precio_busqueda": c["precio_busqueda"],
+                 "motivo": c["motivo"],
                  "args": {"accommodation_id": int(c["id"]), "checkin_date": c["checkin"],
                           "checkout_date": c["checkout"], "number_of_adults": cfg.adultos,
                           "children_ages": list(cfg.ninos_edades), "currency": "USD",

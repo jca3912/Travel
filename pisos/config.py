@@ -34,6 +34,7 @@ class Config:
     m2_minimo: float
     ventanas_por_dia: int
     verificaciones_max: int
+    reverificar_dias: int
     bajada_pct: float
     artifact_url: str
 
@@ -62,6 +63,7 @@ def load(path: Path = CONFIG_PATH) -> Config:
         m2_minimo=float(r.get("m2_minimo", 0)),
         ventanas_por_dia=int(p["ventanas_por_dia"]),
         verificaciones_max=int(p["verificaciones_max"]),
+        reverificar_dias=int(p.get("reverificar_dias", 7)),
         bajada_pct=float(p["bajada_pct"]),
         artifact_url=raw.get("informe", {}).get("artifact_url", ""),
     )

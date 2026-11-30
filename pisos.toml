@@ -44,6 +44,10 @@ ventanas_por_dia   = 4
 # Cuántos candidatos nuevos se verifican a fondo cada día (precio para 3
 # personas y tipo de vivienda). Cada verificación es una llamada más.
 verificaciones_max = 6
+# Un piso ya verificado se vuelve a verificar pasados estos días, cada vez con
+# otras fechas: su precio de búsqueda no cuenta (puede ser de otra unidad), así
+# que es la única forma de tener su precio real en más ventanas y al día.
+reverificar_dias   = 7
 # Una bajada se avisa si el precio cae al menos esto respecto al mínimo
 # anterior de la misma vivienda en la misma ventana.
 bajada_pct         = 0.05

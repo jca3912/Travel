@@ -244,7 +244,7 @@ def _detectar_eventos(store: Store, cfg: Config, run_date: str) -> list[dict]:
     """Novedades y bajadas de la pasada, sobre viviendas que cumplen todo."""
     filas = store.q(
         """
-        SELECT o.*, l.name, l.first_seen, l.dorm_status, l.km
+        SELECT o.*, l.name, l.first_seen, l.dorm_status, l.km, l.verified_at
         FROM observations o JOIN listings l ON l.source=o.source AND l.ext_id=o.ext_id
         WHERE o.run_date=? AND l.dorm_status != ? AND (l.km IS NULL OR l.km <= ?)
           AND NOT EXISTS (SELECT 1 FROM rechazos r WHERE r.source = l.source AND r.ext_id = l.ext_id)
@@ -254,6 +254,8 @@ def _detectar_eventos(store: Store, cfg: Config, run_date: str) -> list[dict]:
     # Precio efectivo por vivienda y ventana: el verificado manda sobre el de búsqueda.
     efectivo: dict[tuple, dict] = {}
     for f in filas:
+        if f["verified_at"] and f["price_kind"] != "verificado":
+            continue    # piso verificado: su precio de búsqueda no es fiable
         k = (f["source"], f["ext_id"], f["checkin"], f["checkout"])
         if k not in efectivo or (f["price_kind"] == "verificado"
                                  and efectivo[k]["price_kind"] != "verificado"):

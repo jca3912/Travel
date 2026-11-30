@@ -214,6 +214,26 @@ with Store(db) as st:
     except DatosInvalidos:
         check("rechaza ids raros", True)
 
+print("piso verificado: sólo cuenta su precio verificado")
+from datetime import date  # noqa: E402
+with Store(db) as st:
+    ci, co = "2027-06-14", "2027-07-05"
+    r = ingest(cfg, st, run("2026-12-05", [
+        {"source": "booking", "checkin": ci, "checkout": co, "ok": True,
+         "resultados": [bk("500", "Apartamentos Adelfas", 2100, ci=ci, co=co),
+                        bk("100", "CriteriaHome nice&easy", 2200, ci=ci, co=co)]}], nombre="r.json"))
+    mejores = {m["ext_id"] for m in report_mod._mejores(cfg, st)}
+    check("un precio de búsqueda barato no saca a un piso verificado",
+          not ({"500", "100"} & mejores), str(mejores))
+    check("ni genera aviso", not [e for e in r.eventos if e["ext_id"] in ("500", "100")], str(r.eventos))
+    cands = {c["id"]: c for c in candidatos_a_verificar(cfg, st, hoy=date(2026, 12, 5))}
+    check("a la semana se re-verifica, en una ventana aún sin verificar",
+          "100" in cands and cands["100"]["checkin"] == ci
+          and cands["100"]["motivo"] == "re-verificación semanal", str(cands.get("100")))
+    check("no se re-verifica lo que salió muy por encima del tope", "500" not in cands)
+    check("antes de 7 días no se re-verifica",
+          "100" not in {c["id"] for c in candidatos_a_verificar(cfg, st, hoy=date(2026, 11, 28))})
+
 print()
 if fallos:
     print(f"{len(fallos)} fallo(s): {', '.join(fallos)}")

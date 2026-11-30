@@ -95,7 +95,10 @@ herramienta y vuelve a cargar. No edites el código para que pase.
 python3 run_pisos.py verificar
 ```
 
-Devuelve hasta 6 viviendas de Booking sin verificar que podrían entrar en presupuesto:
+Devuelve hasta 6 viviendas de Booking: primero las nuevas que podrían entrar en
+presupuesto y después las que toca **re-verificar** (verificadas hace 7 días o más, con
+otras fechas; campo `motivo`). Hazlas todas igual. Un piso ya verificado sólo se muestra
+con su precio verificado, así que sin esta re-verificación su precio se quedaría viejo:
 
 1. Una llamada a `detalles` (todas a la vez). En la descripción busca **sólo** si dice
    explícitamente cuántos dormitorios tiene y si aparece un número de registro o
