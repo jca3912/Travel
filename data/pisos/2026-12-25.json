@@ -1,0 +1,1452 @@
+{
+ "run_date": "2026-12-25",
+ "busquedas": [
+  {
+   "source": "booking",
+   "checkin": "2027-06-08",
+   "checkout": "2027-06-29",
+   "ok": true,
+   "error": null,
+   "resultados": [
+    {
+     "id": "15743353",
+     "nombre": "Casino de la Reina - Guernica",
+     "url": "https://www.booking.com/hotel/es/casino-de-la-reina-guernica.html?aid=8132308&checkin=2027-06-08&checkout=2027-06-29&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-9f1f905ac526dafc",
+     "total_usd": 2351.51,
+     "lat": 40.408904,
+     "lon": -3.702446,
+     "tipo": "Apartamento",
+     "distrito": "Lavapiés",
+     "nota": 8,
+     "opiniones": 3
+    },
+    {
+     "id": "395167",
+     "nombre": "Apartamentos Adelfas",
+     "url": "https://www.booking.com/hotel/es/apartamentos-adelfdas.html?aid=8132308&checkin=2027-06-08&checkout=2027-06-29&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-9f1f905ac526dafc",
+     "total_usd": 2617.66,
+     "lat": 40.401747,
+     "lon": -3.668979,
+     "tipo": "Apartamento",
+     "distrito": "Retiro",
+     "nota": 7.8,
+     "opiniones": 403
+    },
+    {
+     "id": "2875963",
+     "nombre": "Apartamentos Villablino Arturo Soria",
+     "url": "https://www.booking.com/hotel/es/apartamentos-villablino-arturo-soria.html?aid=8132308&checkin=2027-06-08&checkout=2027-06-29&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-9f1f905ac526dafc",
+     "total_usd": 3314.5,
+     "lat": 40.461284,
+     "lon": -3.661494,
+     "tipo": "Apartamento",
+     "distrito": "Ciudad Lineal",
+     "nota": 7.4,
+     "opiniones": 183
+    },
+    {
+     "id": "2727578",
+     "nombre": "En Palacio Casa Entera con Dos Suites",
+     "url": "https://www.booking.com/hotel/es/en-palacio-casa-entera-con-dos-suites.html?aid=8132308&checkin=2027-06-08&checkout=2027-06-29&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-9f1f905ac526dafc",
+     "total_usd": 3317.77,
+     "lat": 40.418849,
+     "lon": -3.710628,
+     "tipo": "Apartamento",
+     "distrito": "Centro de Madrid",
+     "nota": 9.3,
+     "opiniones": 17
+    },
+    {
+     "id": "12348996",
+     "nombre": "Plenora Alejandro Dumas",
+     "url": "https://www.booking.com/hotel/es/premium-apartments-in-the-madrid-rio-area-your-home-in-the-center-of-the-city.html?aid=8132308&checkin=2027-06-08&checkout=2027-06-29&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-9f1f905ac526dafc",
+     "total_usd": 3175.83,
+     "lat": 40.403412,
+     "lon": -3.718679,
+     "tipo": "Apartamento",
+     "distrito": "Arganzuela",
+     "nota": 8.7,
+     "opiniones": 1043
+    },
+    {
+     "id": "12751451",
+     "nombre": "PALERMO ROOMs & HOTELs",
+     "url": "https://www.booking.com/hotel/es/lemon-apartment-bernabeu.html?aid=8132308&checkin=2027-06-08&checkout=2027-06-29&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-9f1f905ac526dafc",
+     "total_usd": 3061.53,
+     "lat": 40.462095,
+     "lon": -3.696286,
+     "tipo": "Apartahotel",
+     "distrito": "Tetuán",
+     "nota": 8.8,
+     "opiniones": 640
+    },
+    {
+     "id": "4569979",
+     "nombre": "MAD Apartments by Olala Homes",
+     "url": "https://www.booking.com/hotel/es/olala-mad-apartments.html?aid=8132308&checkin=2027-06-08&checkout=2027-06-29&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-9f1f905ac526dafc",
+     "total_usd": 3286.21,
+     "lat": 40.396437,
+     "lon": -3.661591,
+     "tipo": "Apartamento",
+     "distrito": "Puente de Vallecas",
+     "nota": 7.8,
+     "opiniones": 795
+    },
+    {
+     "id": "13613816",
+     "nombre": "AeroSuites102 Alojamiento Madrid",
+     "url": "https://www.booking.com/hotel/es/aerosuites102-alojamiento-madrid.html?aid=8132308&checkin=2027-06-08&checkout=2027-06-29&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-9f1f905ac526dafc",
+     "total_usd": 2714.8,
+     "lat": 40.474682,
+     "lon": -3.580974,
+     "tipo": "Apartamento",
+     "distrito": "Barajas",
+     "nota": 9.1,
+     "opiniones": 31
+    },
+    {
+     "id": "14965759",
+     "nombre": "Stay in Spain - Apartamentos Armenteros 26",
+     "url": "https://www.booking.com/hotel/es/apartamentos-acogedores-nuevo-a-estrenar-a26.html?aid=8132308&checkin=2027-06-08&checkout=2027-06-29&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-9f1f905ac526dafc",
+     "total_usd": 2626.74,
+     "lat": 40.463932,
+     "lon": -3.712628,
+     "tipo": "Apartamento",
+     "distrito": "Moncloa - Aravaca",
+     "nota": 9,
+     "opiniones": 225
+    },
+    {
+     "id": "11762674",
+     "nombre": "Apartamentos Cuerda Larga",
+     "url": "https://www.booking.com/hotel/es/apartamentos-cuerda-larga.html?aid=8132308&checkin=2027-06-08&checkout=2027-06-29&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-9f1f905ac526dafc",
+     "total_usd": 2921.69,
+     "lat": 40.748376,
+     "lon": -3.784489,
+     "tipo": "Apartamento",
+     "distrito": null,
+     "nota": 9.4,
+     "opiniones": 250
+    },
+    {
+     "id": "17143994",
+     "nombre": "A 2 min del Parque Madrid Río, Terraza, Relax y Vistas",
+     "url": "https://www.booking.com/hotel/es/a-2-min-del-parque-madrid-rio-terraza-relax-y-vistas.html?aid=8132308&checkin=2027-06-08&checkout=2027-06-29&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-9f1f905ac526dafc",
+     "total_usd": 2660.71,
+     "lat": 40.38892,
+     "lon": -3.700618,
+     "tipo": "Apartamento",
+     "distrito": "Usera",
+     "nota": 7,
+     "opiniones": 1
+    },
+    {
+     "id": "11206233",
+     "nombre": "Apartamento en Huertas",
+     "url": "https://www.booking.com/hotel/es/apartamento-en-huertas-madrid.html?aid=8132308&checkin=2027-06-08&checkout=2027-06-29&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-9f1f905ac526dafc",
+     "total_usd": 3253.72,
+     "lat": 40.413819,
+     "lon": -3.700502,
+     "tipo": "Apartamento",
+     "distrito": "Centro de Madrid",
+     "nota": 8.5,
+     "opiniones": 262
+    },
+    {
+     "id": "13953104",
+     "nombre": "habitación con 2 ventanas al exterior",
+     "url": "https://www.booking.com/hotel/es/estudio-de-tres-camas-con-2-ventanas-al-exterior.html?aid=8132308&checkin=2027-06-08&checkout=2027-06-29&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-9f1f905ac526dafc",
+     "total_usd": 2411,
+     "lat": 40.403556,
+     "lon": -3.705141,
+     "tipo": "Apartamento",
+     "distrito": "Arganzuela",
+     "nota": 7.9,
+     "opiniones": 128
+    },
+    {
+     "id": "15829737",
+     "nombre": "Apartahotel Quo Eraso",
+     "url": "https://www.booking.com/hotel/es/apartahotel-quo-eraso-madrid.html?aid=8132308&checkin=2027-06-08&checkout=2027-06-29&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-9f1f905ac526dafc",
+     "total_usd": 3243.19,
+     "lat": 40.433898,
+     "lon": -3.671886,
+     "tipo": "Apartahotel",
+     "distrito": "Salamanca",
+     "nota": 8.6,
+     "opiniones": 956
+    },
+    {
+     "id": "6436486",
+     "nombre": "Acogedor estudio en Cuatro Caminos by beBalmy",
+     "url": "https://www.booking.com/hotel/es/acogedor-estudio-en-cuatro-caminos.html?aid=8132308&checkin=2027-06-08&checkout=2027-06-29&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-9f1f905ac526dafc",
+     "total_usd": 3088.32,
+     "lat": 40.448203,
+     "lon": -3.704149,
+     "tipo": "Apartamento",
+     "distrito": "Tetuán",
+     "nota": 7.9,
+     "opiniones": 92
+    },
+    {
+     "id": "17796390",
+     "nombre": "AT Bravo Murilo",
+     "url": "https://www.booking.com/hotel/es/at-bravo-murilo.html?aid=8132308&checkin=2027-06-08&checkout=2027-06-29&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-9f1f905ac526dafc",
+     "total_usd": 2842.49,
+     "lat": 40.466208,
+     "lon": -3.701882,
+     "tipo": "Apartamento",
+     "distrito": "Tetuán",
+     "nota": null,
+     "opiniones": null
+    },
+    {
+     "id": "16011492",
+     "nombre": "Alojamiento en Santa Eugenia B",
+     "url": "https://www.booking.com/hotel/es/apartamentos-santa-eugenia-b.html?aid=8132308&checkin=2027-06-08&checkout=2027-06-29&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-9f1f905ac526dafc",
+     "total_usd": 3200.38,
+     "lat": 40.382172,
+     "lon": -3.61112,
+     "tipo": "Apartamento",
+     "distrito": "Villa de Vallecas",
+     "nota": 9.5,
+     "opiniones": 4
+    },
+    {
+     "id": "2795039",
+     "nombre": "Apartamento 6 Mirasierras",
+     "url": "https://www.booking.com/hotel/es/apartamento-6-mirasierras.html?aid=8132308&checkin=2027-06-08&checkout=2027-06-29&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-9f1f905ac526dafc",
+     "total_usd": 3225.73,
+     "lat": 40.390476,
+     "lon": -3.708634,
+     "tipo": "Apartamento",
+     "distrito": "Usera",
+     "nota": 7.9,
+     "opiniones": 131
+    },
+    {
+     "id": "15003999",
+     "nombre": "Oliva Bernabéu - Suites de Diseño Industrial",
+     "url": "https://www.booking.com/hotel/es/bernabeu-industrial-suites-alquiler-temporal.html?aid=8132308&checkin=2027-06-08&checkout=2027-06-29&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-9f1f905ac526dafc",
+     "total_usd": 3311.68,
+     "lat": 40.44932,
+     "lon": -3.701773,
+     "tipo": "Apartamento",
+     "distrito": "Tetuán",
+     "nota": 7.1,
+     "opiniones": 62
+    },
+    {
+     "id": "1796380",
+     "nombre": "CriteriaHome! nice&easy",
+     "url": "https://www.booking.com/hotel/es/ch5-loft-duplex-mega.html?aid=8132308&checkin=2027-06-08&checkout=2027-06-29&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-9f1f905ac526dafc",
+     "total_usd": 2054.49,
+     "lat": 40.333671,
+     "lon": -3.703051,
+     "tipo": "Apartamento",
+     "distrito": "Villaverde",
+     "nota": 8.9,
+     "opiniones": 761
+    }
+   ]
+  },
+  {
+   "source": "booking",
+   "checkin": "2027-06-15",
+   "checkout": "2027-07-06",
+   "ok": true,
+   "error": null,
+   "resultados": [
+    {
+     "id": "15743353",
+     "nombre": "Casino de la Reina - Guernica",
+     "url": "https://www.booking.com/hotel/es/casino-de-la-reina-guernica.html?aid=8132308&checkin=2027-06-15&checkout=2027-07-06&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-dbedd48c324dbe77",
+     "total_usd": 2351.51,
+     "lat": 40.408904,
+     "lon": -3.702446,
+     "tipo": "Apartamento",
+     "distrito": "Lavapiés",
+     "nota": 8,
+     "opiniones": 3
+    },
+    {
+     "id": "395167",
+     "nombre": "Apartamentos Adelfas",
+     "url": "https://www.booking.com/hotel/es/apartamentos-adelfdas.html?aid=8132308&checkin=2027-06-15&checkout=2027-07-06&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-dbedd48c324dbe77",
+     "total_usd": 2617.66,
+     "lat": 40.401747,
+     "lon": -3.668979,
+     "tipo": "Apartamento",
+     "distrito": "Retiro",
+     "nota": 7.8,
+     "opiniones": 403
+    },
+    {
+     "id": "2875963",
+     "nombre": "Apartamentos Villablino Arturo Soria",
+     "url": "https://www.booking.com/hotel/es/apartamentos-villablino-arturo-soria.html?aid=8132308&checkin=2027-06-15&checkout=2027-07-06&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-dbedd48c324dbe77",
+     "total_usd": 3314.5,
+     "lat": 40.461284,
+     "lon": -3.661494,
+     "tipo": "Apartamento",
+     "distrito": "Ciudad Lineal",
+     "nota": 7.4,
+     "opiniones": 183
+    },
+    {
+     "id": "2727578",
+     "nombre": "En Palacio Casa Entera con Dos Suites",
+     "url": "https://www.booking.com/hotel/es/en-palacio-casa-entera-con-dos-suites.html?aid=8132308&checkin=2027-06-15&checkout=2027-07-06&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-dbedd48c324dbe77",
+     "total_usd": 3296.97,
+     "lat": 40.418849,
+     "lon": -3.710628,
+     "tipo": "Apartamento",
+     "distrito": "Centro de Madrid",
+     "nota": 9.3,
+     "opiniones": 17
+    },
+    {
+     "id": "12348996",
+     "nombre": "Plenora Alejandro Dumas",
+     "url": "https://www.booking.com/hotel/es/premium-apartments-in-the-madrid-rio-area-your-home-in-the-center-of-the-city.html?aid=8132308&checkin=2027-06-15&checkout=2027-07-06&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-dbedd48c324dbe77",
+     "total_usd": 3139.92,
+     "lat": 40.403412,
+     "lon": -3.718679,
+     "tipo": "Apartamento",
+     "distrito": "Arganzuela",
+     "nota": 8.7,
+     "opiniones": 1043
+    },
+    {
+     "id": "4569979",
+     "nombre": "MAD Apartments by Olala Homes",
+     "url": "https://www.booking.com/hotel/es/olala-mad-apartments.html?aid=8132308&checkin=2027-06-15&checkout=2027-07-06&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-dbedd48c324dbe77",
+     "total_usd": 3208.37,
+     "lat": 40.396437,
+     "lon": -3.661591,
+     "tipo": "Apartamento",
+     "distrito": "Puente de Vallecas",
+     "nota": 7.8,
+     "opiniones": 795
+    },
+    {
+     "id": "12751451",
+     "nombre": "PALERMO ROOMs & HOTELs",
+     "url": "https://www.booking.com/hotel/es/lemon-apartment-bernabeu.html?aid=8132308&checkin=2027-06-15&checkout=2027-07-06&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-dbedd48c324dbe77",
+     "total_usd": 3253.34,
+     "lat": 40.462095,
+     "lon": -3.696286,
+     "tipo": "Apartahotel",
+     "distrito": "Tetuán",
+     "nota": 8.8,
+     "opiniones": 640
+    },
+    {
+     "id": "13613816",
+     "nombre": "AeroSuites102 Alojamiento Madrid",
+     "url": "https://www.booking.com/hotel/es/aerosuites102-alojamiento-madrid.html?aid=8132308&checkin=2027-06-15&checkout=2027-07-06&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-dbedd48c324dbe77",
+     "total_usd": 2714.8,
+     "lat": 40.474682,
+     "lon": -3.580974,
+     "tipo": "Apartamento",
+     "distrito": "Barajas",
+     "nota": 9.1,
+     "opiniones": 31
+    },
+    {
+     "id": "14965759",
+     "nombre": "Stay in Spain - Apartamentos Armenteros 26",
+     "url": "https://www.booking.com/hotel/es/apartamentos-acogedores-nuevo-a-estrenar-a26.html?aid=8132308&checkin=2027-06-15&checkout=2027-07-06&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-dbedd48c324dbe77",
+     "total_usd": 2626.74,
+     "lat": 40.463932,
+     "lon": -3.712628,
+     "tipo": "Apartamento",
+     "distrito": "Moncloa - Aravaca",
+     "nota": 9,
+     "opiniones": 225
+    },
+    {
+     "id": "17143994",
+     "nombre": "A 2 min del Parque Madrid Río, Terraza, Relax y Vistas",
+     "url": "https://www.booking.com/hotel/es/a-2-min-del-parque-madrid-rio-terraza-relax-y-vistas.html?aid=8132308&checkin=2027-06-15&checkout=2027-07-06&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-dbedd48c324dbe77",
+     "total_usd": 2553.48,
+     "lat": 40.38892,
+     "lon": -3.700618,
+     "tipo": "Apartamento",
+     "distrito": "Usera",
+     "nota": 7,
+     "opiniones": 1
+    },
+    {
+     "id": "11762674",
+     "nombre": "Apartamentos Cuerda Larga",
+     "url": "https://www.booking.com/hotel/es/apartamentos-cuerda-larga.html?aid=8132308&checkin=2027-06-15&checkout=2027-07-06&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-dbedd48c324dbe77",
+     "total_usd": 2921.69,
+     "lat": 40.748376,
+     "lon": -3.784489,
+     "tipo": "Apartamento",
+     "distrito": null,
+     "nota": 9.4,
+     "opiniones": 250
+    },
+    {
+     "id": "15829737",
+     "nombre": "Apartahotel Quo Eraso",
+     "url": "https://www.booking.com/hotel/es/apartahotel-quo-eraso-madrid.html?aid=8132308&checkin=2027-06-15&checkout=2027-07-06&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-dbedd48c324dbe77",
+     "total_usd": 3030.38,
+     "lat": 40.433898,
+     "lon": -3.671886,
+     "tipo": "Apartahotel",
+     "distrito": "Salamanca",
+     "nota": 8.6,
+     "opiniones": 956
+    },
+    {
+     "id": "13953104",
+     "nombre": "habitación con 2 ventanas al exterior",
+     "url": "https://www.booking.com/hotel/es/estudio-de-tres-camas-con-2-ventanas-al-exterior.html?aid=8132308&checkin=2027-06-15&checkout=2027-07-06&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-dbedd48c324dbe77",
+     "total_usd": 2411,
+     "lat": 40.403556,
+     "lon": -3.705141,
+     "tipo": "Apartamento",
+     "distrito": "Arganzuela",
+     "nota": 7.9,
+     "opiniones": 128
+    },
+    {
+     "id": "6436486",
+     "nombre": "Acogedor estudio en Cuatro Caminos by beBalmy",
+     "url": "https://www.booking.com/hotel/es/acogedor-estudio-en-cuatro-caminos.html?aid=8132308&checkin=2027-06-15&checkout=2027-07-06&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-dbedd48c324dbe77",
+     "total_usd": 3117.01,
+     "lat": 40.448203,
+     "lon": -3.704149,
+     "tipo": "Apartamento",
+     "distrito": "Tetuán",
+     "nota": 7.9,
+     "opiniones": 92
+    },
+    {
+     "id": "13614206",
+     "nombre": "AeroSuites202 Alojamiento Madrid",
+     "url": "https://www.booking.com/hotel/es/aerosuites202-alojamiento-madrid.html?aid=8132308&checkin=2027-06-15&checkout=2027-07-06&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-dbedd48c324dbe77",
+     "total_usd": 2346.99,
+     "lat": 40.474682,
+     "lon": -3.580974,
+     "tipo": "Apartamento",
+     "distrito": "Barajas",
+     "nota": 8.5,
+     "opiniones": 23
+    },
+    {
+     "id": "12036588",
+     "nombre": "Modern Duplex-2Bedrooms 1.5Baths-Delicias",
+     "url": "https://www.booking.com/hotel/es/modern-duplex-2bedrooms-1-5baths-delicias.html?aid=8132308&checkin=2027-06-15&checkout=2027-07-06&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-dbedd48c324dbe77",
+     "total_usd": 3252.58,
+     "lat": 40.397143,
+     "lon": -3.699699,
+     "tipo": "Apartamento",
+     "distrito": "Arganzuela",
+     "nota": 8.6,
+     "opiniones": 28
+    },
+    {
+     "id": "17796390",
+     "nombre": "AT Bravo Murilo",
+     "url": "https://www.booking.com/hotel/es/at-bravo-murilo.html?aid=8132308&checkin=2027-06-15&checkout=2027-07-06&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-dbedd48c324dbe77",
+     "total_usd": 2972.11,
+     "lat": 40.466208,
+     "lon": -3.701882,
+     "tipo": "Apartamento",
+     "distrito": "Tetuán",
+     "nota": null,
+     "opiniones": null
+    },
+    {
+     "id": "15003999",
+     "nombre": "Oliva Bernabéu - Suites de Diseño Industrial",
+     "url": "https://www.booking.com/hotel/es/bernabeu-industrial-suites-alquiler-temporal.html?aid=8132308&checkin=2027-06-15&checkout=2027-07-06&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-dbedd48c324dbe77",
+     "total_usd": 3306.86,
+     "lat": 40.44932,
+     "lon": -3.701773,
+     "tipo": "Apartamento",
+     "distrito": "Tetuán",
+     "nota": 7.1,
+     "opiniones": 62
+    },
+    {
+     "id": "10554698",
+     "nombre": "GuestReady - Pleasent stay in Madrid",
+     "url": "https://www.booking.com/hotel/es/guestready-concepcion-city-sports-arena-stay.html?aid=8132308&checkin=2027-06-15&checkout=2027-07-06&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-dbedd48c324dbe77",
+     "total_usd": 2415.2,
+     "lat": 40.439227,
+     "lon": -3.64408,
+     "tipo": "Apartamento",
+     "distrito": "Ciudad Lineal",
+     "nota": 8.8,
+     "opiniones": 52
+    },
+    {
+     "id": "17359686",
+     "nombre": "Cozy Studio Vistalegre",
+     "url": "https://www.booking.com/hotel/es/cozy-studio-vistalegre-i.html?aid=8132308&checkin=2027-06-15&checkout=2027-07-06&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-dbedd48c324dbe77",
+     "total_usd": 3199.86,
+     "lat": 40.384887,
+     "lon": -3.742314,
+     "tipo": "Apartamento",
+     "distrito": "Carabanchel",
+     "nota": 9.4,
+     "opiniones": 10
+    }
+   ]
+  },
+  {
+   "source": "booking",
+   "checkin": "2027-06-22",
+   "checkout": "2027-07-13",
+   "ok": true,
+   "error": null,
+   "resultados": [
+    {
+     "id": "15743353",
+     "nombre": "Casino de la Reina - Guernica",
+     "url": "https://www.booking.com/hotel/es/casino-de-la-reina-guernica.html?aid=8132308&checkin=2027-06-22&checkout=2027-07-13&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-bf30fcf2d3125fc9",
+     "total_usd": 2351.51,
+     "lat": 40.408904,
+     "lon": -3.702446,
+     "tipo": "Apartamento",
+     "distrito": "Lavapiés",
+     "nota": 8,
+     "opiniones": 3
+    },
+    {
+     "id": "395167",
+     "nombre": "Apartamentos Adelfas",
+     "url": "https://www.booking.com/hotel/es/apartamentos-adelfdas.html?aid=8132308&checkin=2027-06-22&checkout=2027-07-13&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-bf30fcf2d3125fc9",
+     "total_usd": 2617.66,
+     "lat": 40.401747,
+     "lon": -3.668979,
+     "tipo": "Apartamento",
+     "distrito": "Retiro",
+     "nota": 7.8,
+     "opiniones": 403
+    },
+    {
+     "id": "2875963",
+     "nombre": "Apartamentos Villablino Arturo Soria",
+     "url": "https://www.booking.com/hotel/es/apartamentos-villablino-arturo-soria.html?aid=8132308&checkin=2027-06-22&checkout=2027-07-13&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-bf30fcf2d3125fc9",
+     "total_usd": 3314.5,
+     "lat": 40.461284,
+     "lon": -3.661494,
+     "tipo": "Apartamento",
+     "distrito": "Ciudad Lineal",
+     "nota": 7.4,
+     "opiniones": 183
+    },
+    {
+     "id": "2727578",
+     "nombre": "En Palacio Casa Entera con Dos Suites",
+     "url": "https://www.booking.com/hotel/es/en-palacio-casa-entera-con-dos-suites.html?aid=8132308&checkin=2027-06-22&checkout=2027-07-13&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-bf30fcf2d3125fc9",
+     "total_usd": 3267.86,
+     "lat": 40.418849,
+     "lon": -3.710628,
+     "tipo": "Apartamento",
+     "distrito": "Centro de Madrid",
+     "nota": 9.3,
+     "opiniones": 17
+    },
+    {
+     "id": "4569979",
+     "nombre": "MAD Apartments by Olala Homes",
+     "url": "https://www.booking.com/hotel/es/olala-mad-apartments.html?aid=8132308&checkin=2027-06-22&checkout=2027-07-13&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-bf30fcf2d3125fc9",
+     "total_usd": 3239.68,
+     "lat": 40.396437,
+     "lon": -3.661591,
+     "tipo": "Apartamento",
+     "distrito": "Puente de Vallecas",
+     "nota": 7.8,
+     "opiniones": 795
+    },
+    {
+     "id": "14965759",
+     "nombre": "Stay in Spain - Apartamentos Armenteros 26",
+     "url": "https://www.booking.com/hotel/es/apartamentos-acogedores-nuevo-a-estrenar-a26.html?aid=8132308&checkin=2027-06-22&checkout=2027-07-13&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-bf30fcf2d3125fc9",
+     "total_usd": 2626.74,
+     "lat": 40.463932,
+     "lon": -3.712628,
+     "tipo": "Apartamento",
+     "distrito": "Moncloa - Aravaca",
+     "nota": 9,
+     "opiniones": 225
+    },
+    {
+     "id": "17143994",
+     "nombre": "A 2 min del Parque Madrid Río, Terraza, Relax y Vistas",
+     "url": "https://www.booking.com/hotel/es/a-2-min-del-parque-madrid-rio-terraza-relax-y-vistas.html?aid=8132308&checkin=2027-06-22&checkout=2027-07-13&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-bf30fcf2d3125fc9",
+     "total_usd": 2557.48,
+     "lat": 40.38892,
+     "lon": -3.700618,
+     "tipo": "Apartamento",
+     "distrito": "Usera",
+     "nota": 7,
+     "opiniones": 1
+    },
+    {
+     "id": "11762674",
+     "nombre": "Apartamentos Cuerda Larga",
+     "url": "https://www.booking.com/hotel/es/apartamentos-cuerda-larga.html?aid=8132308&checkin=2027-06-22&checkout=2027-07-13&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-bf30fcf2d3125fc9",
+     "total_usd": 2921.69,
+     "lat": 40.748376,
+     "lon": -3.784489,
+     "tipo": "Apartamento",
+     "distrito": null,
+     "nota": 9.4,
+     "opiniones": 250
+    },
+    {
+     "id": "13613816",
+     "nombre": "AeroSuites102 Alojamiento Madrid",
+     "url": "https://www.booking.com/hotel/es/aerosuites102-alojamiento-madrid.html?aid=8132308&checkin=2027-06-22&checkout=2027-07-13&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-bf30fcf2d3125fc9",
+     "total_usd": 2924.97,
+     "lat": 40.474682,
+     "lon": -3.580974,
+     "tipo": "Apartamento",
+     "distrito": "Barajas",
+     "nota": 9.1,
+     "opiniones": 31
+    },
+    {
+     "id": "15829737",
+     "nombre": "Apartahotel Quo Eraso",
+     "url": "https://www.booking.com/hotel/es/apartahotel-quo-eraso-madrid.html?aid=8132308&checkin=2027-06-22&checkout=2027-07-13&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-bf30fcf2d3125fc9",
+     "total_usd": 3262.11,
+     "lat": 40.433898,
+     "lon": -3.671886,
+     "tipo": "Apartahotel",
+     "distrito": "Salamanca",
+     "nota": 8.6,
+     "opiniones": 956
+    },
+    {
+     "id": "6436486",
+     "nombre": "Acogedor estudio en Cuatro Caminos by beBalmy",
+     "url": "https://www.booking.com/hotel/es/acogedor-estudio-en-cuatro-caminos.html?aid=8132308&checkin=2027-06-22&checkout=2027-07-13&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-bf30fcf2d3125fc9",
+     "total_usd": 3113.94,
+     "lat": 40.448203,
+     "lon": -3.704149,
+     "tipo": "Apartamento",
+     "distrito": "Tetuán",
+     "nota": 7.9,
+     "opiniones": 92
+    },
+    {
+     "id": "13614206",
+     "nombre": "AeroSuites202 Alojamiento Madrid",
+     "url": "https://www.booking.com/hotel/es/aerosuites202-alojamiento-madrid.html?aid=8132308&checkin=2027-06-22&checkout=2027-07-13&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-bf30fcf2d3125fc9",
+     "total_usd": 2346.99,
+     "lat": 40.474682,
+     "lon": -3.580974,
+     "tipo": "Apartamento",
+     "distrito": "Barajas",
+     "nota": 8.5,
+     "opiniones": 23
+    },
+    {
+     "id": "12036588",
+     "nombre": "Modern Duplex-2Bedrooms 1.5Baths-Delicias",
+     "url": "https://www.booking.com/hotel/es/modern-duplex-2bedrooms-1-5baths-delicias.html?aid=8132308&checkin=2027-06-22&checkout=2027-07-13&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-bf30fcf2d3125fc9",
+     "total_usd": 3317.74,
+     "lat": 40.397143,
+     "lon": -3.699699,
+     "tipo": "Apartamento",
+     "distrito": "Arganzuela",
+     "nota": 8.6,
+     "opiniones": 28
+    },
+    {
+     "id": "11310555",
+     "nombre": "Stylish Duplex-1Bedroom-1.5Baths-Delicias Atocha",
+     "url": "https://www.booking.com/hotel/es/1-bedroom-1-5-bathrooms-furnished-delicias-atocha-cozy-mintystay.html?aid=8132308&checkin=2027-06-22&checkout=2027-07-13&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-bf30fcf2d3125fc9",
+     "total_usd": 2964.41,
+     "lat": 40.397143,
+     "lon": -3.699699,
+     "tipo": "Apartamento",
+     "distrito": "Arganzuela",
+     "nota": 7.8,
+     "opiniones": 50
+    },
+    {
+     "id": "17796390",
+     "nombre": "AT Bravo Murilo",
+     "url": "https://www.booking.com/hotel/es/at-bravo-murilo.html?aid=8132308&checkin=2027-06-22&checkout=2027-07-13&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-bf30fcf2d3125fc9",
+     "total_usd": 3155.99,
+     "lat": 40.466208,
+     "lon": -3.701882,
+     "tipo": "Apartamento",
+     "distrito": "Tetuán",
+     "nota": null,
+     "opiniones": null
+    },
+    {
+     "id": "17359686",
+     "nombre": "Cozy Studio Vistalegre",
+     "url": "https://www.booking.com/hotel/es/cozy-studio-vistalegre-i.html?aid=8132308&checkin=2027-06-22&checkout=2027-07-13&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-bf30fcf2d3125fc9",
+     "total_usd": 3232.94,
+     "lat": 40.384887,
+     "lon": -3.742314,
+     "tipo": "Apartamento",
+     "distrito": "Carabanchel",
+     "nota": 9.4,
+     "opiniones": 10
+    },
+    {
+     "id": "12276353",
+     "nombre": "Solana de Luche, casa independiente tipo loft con terraza en Puerta del Ángel",
+     "url": "https://www.booking.com/hotel/es/puerta-del-angel-loft-con-terraza.html?aid=8132308&checkin=2027-06-22&checkout=2027-07-13&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-bf30fcf2d3125fc9",
+     "total_usd": 3307.26,
+     "lat": 40.406767,
+     "lon": -3.733175,
+     "tipo": "Apartamento",
+     "distrito": "Latina",
+     "nota": 8.4,
+     "opiniones": 60
+    },
+    {
+     "id": "8315251",
+     "nombre": "Suitur Apartment Hita III Centro Madrid",
+     "url": "https://www.booking.com/hotel/es/suitur-apartment-hita-iii-centro-madrid.html?aid=8132308&checkin=2027-06-22&checkout=2027-07-13&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-bf30fcf2d3125fc9",
+     "total_usd": 3309.31,
+     "lat": 40.420766,
+     "lon": -3.705573,
+     "tipo": "Apartamento",
+     "distrito": "Centro de Madrid",
+     "nota": 7.7,
+     "opiniones": 36
+    },
+    {
+     "id": "11497889",
+     "nombre": "Housing Simancas by SharingCo",
+     "url": "https://www.booking.com/hotel/es/simancas-por-sharingco.html?aid=8132308&checkin=2027-06-22&checkout=2027-07-13&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-bf30fcf2d3125fc9",
+     "total_usd": 3047.95,
+     "lat": 40.465478,
+     "lon": -3.695116,
+     "tipo": "Apartamento",
+     "distrito": "Tetuán",
+     "nota": 8,
+     "opiniones": 350
+    },
+    {
+     "id": "17007287",
+     "nombre": "Relax and Enjoy Madrid",
+     "url": "https://www.booking.com/hotel/es/relax-and-enjoy-madrid.html?aid=8132308&checkin=2027-06-22&checkout=2027-07-13&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-bf30fcf2d3125fc9",
+     "total_usd": 2742.53,
+     "lat": 40.393946,
+     "lon": -3.663164,
+     "tipo": "Apartamento",
+     "distrito": "Puente de Vallecas",
+     "nota": null,
+     "opiniones": null
+    }
+   ]
+  },
+  {
+   "source": "booking",
+   "checkin": "2027-06-29",
+   "checkout": "2027-07-20",
+   "ok": true,
+   "error": null,
+   "resultados": [
+    {
+     "id": "16980547",
+     "nombre": "Villa Clara",
+     "url": "https://www.booking.com/hotel/es/villa-clara-pozuelo-de-alarcon.html?aid=8132308&checkin=2027-06-29&checkout=2027-07-20&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-f3eab9e77f346f30",
+     "total_usd": 2765.13,
+     "lat": 40.452787,
+     "lon": -3.796062,
+     "tipo": "Apartamento",
+     "distrito": null,
+     "nota": 8.3,
+     "opiniones": 25
+    },
+    {
+     "id": "395167",
+     "nombre": "Apartamentos Adelfas",
+     "url": "https://www.booking.com/hotel/es/apartamentos-adelfdas.html?aid=8132308&checkin=2027-06-29&checkout=2027-07-20&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-f3eab9e77f346f30",
+     "total_usd": 2481.55,
+     "lat": 40.401747,
+     "lon": -3.668979,
+     "tipo": "Apartamento",
+     "distrito": "Retiro",
+     "nota": 7.8,
+     "opiniones": 403
+    },
+    {
+     "id": "15743353",
+     "nombre": "Casino de la Reina - Guernica",
+     "url": "https://www.booking.com/hotel/es/casino-de-la-reina-guernica.html?aid=8132308&checkin=2027-06-29&checkout=2027-07-20&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-f3eab9e77f346f30",
+     "total_usd": 2351.51,
+     "lat": 40.408904,
+     "lon": -3.702446,
+     "tipo": "Apartamento",
+     "distrito": "Lavapiés",
+     "nota": 8,
+     "opiniones": 3
+    },
+    {
+     "id": "2875963",
+     "nombre": "Apartamentos Villablino Arturo Soria",
+     "url": "https://www.booking.com/hotel/es/apartamentos-villablino-arturo-soria.html?aid=8132308&checkin=2027-06-29&checkout=2027-07-20&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-f3eab9e77f346f30",
+     "total_usd": 3143.49,
+     "lat": 40.461284,
+     "lon": -3.661494,
+     "tipo": "Apartamento",
+     "distrito": "Ciudad Lineal",
+     "nota": 7.4,
+     "opiniones": 183
+    },
+    {
+     "id": "12348996",
+     "nombre": "Plenora Alejandro Dumas",
+     "url": "https://www.booking.com/hotel/es/premium-apartments-in-the-madrid-rio-area-your-home-in-the-center-of-the-city.html?aid=8132308&checkin=2027-06-29&checkout=2027-07-20&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-f3eab9e77f346f30",
+     "total_usd": 2813.27,
+     "lat": 40.403412,
+     "lon": -3.718679,
+     "tipo": "Apartamento",
+     "distrito": "Arganzuela",
+     "nota": 8.7,
+     "opiniones": 1043
+    },
+    {
+     "id": "2727578",
+     "nombre": "En Palacio Casa Entera con Dos Suites",
+     "url": "https://www.booking.com/hotel/es/en-palacio-casa-entera-con-dos-suites.html?aid=8132308&checkin=2027-06-29&checkout=2027-07-20&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-f3eab9e77f346f30",
+     "total_usd": 3238.73,
+     "lat": 40.418849,
+     "lon": -3.710628,
+     "tipo": "Apartamento",
+     "distrito": "Centro de Madrid",
+     "nota": 9.3,
+     "opiniones": 17
+    },
+    {
+     "id": "4569979",
+     "nombre": "MAD Apartments by Olala Homes",
+     "url": "https://www.booking.com/hotel/es/olala-mad-apartments.html?aid=8132308&checkin=2027-06-29&checkout=2027-07-20&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-f3eab9e77f346f30",
+     "total_usd": 2713.4,
+     "lat": 40.396437,
+     "lon": -3.661591,
+     "tipo": "Apartamento",
+     "distrito": "Puente de Vallecas",
+     "nota": 7.8,
+     "opiniones": 795
+    },
+    {
+     "id": "17143994",
+     "nombre": "A 2 min del Parque Madrid Río, Terraza, Relax y Vistas",
+     "url": "https://www.booking.com/hotel/es/a-2-min-del-parque-madrid-rio-terraza-relax-y-vistas.html?aid=8132308&checkin=2027-06-29&checkout=2027-07-20&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-f3eab9e77f346f30",
+     "total_usd": 2141.56,
+     "lat": 40.38892,
+     "lon": -3.700618,
+     "tipo": "Apartamento",
+     "distrito": "Usera",
+     "nota": 7,
+     "opiniones": 1
+    },
+    {
+     "id": "17526810",
+     "nombre": "ACERO HOME Jaime Vera 58",
+     "url": "https://www.booking.com/hotel/es/acero-home-jaime-vera-58.html?aid=8132308&checkin=2027-06-29&checkout=2027-07-20&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-f3eab9e77f346f30",
+     "total_usd": 2735.31,
+     "lat": 40.409634,
+     "lon": -3.728713,
+     "tipo": "Apartamento",
+     "distrito": "Latina",
+     "nota": 9.7,
+     "opiniones": 4
+    },
+    {
+     "id": "14965759",
+     "nombre": "Stay in Spain - Apartamentos Armenteros 26",
+     "url": "https://www.booking.com/hotel/es/apartamentos-acogedores-nuevo-a-estrenar-a26.html?aid=8132308&checkin=2027-06-29&checkout=2027-07-20&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-f3eab9e77f346f30",
+     "total_usd": 2401.96,
+     "lat": 40.463932,
+     "lon": -3.712628,
+     "tipo": "Apartamento",
+     "distrito": "Moncloa - Aravaca",
+     "nota": 9,
+     "opiniones": 225
+    },
+    {
+     "id": "4047437",
+     "nombre": "Horoko Apartments by gaiarooms",
+     "url": "https://www.booking.com/hotel/es/miosotis13-madrid.html?aid=8132308&checkin=2027-06-29&checkout=2027-07-20&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-f3eab9e77f346f30",
+     "total_usd": 3007.15,
+     "lat": 40.464637,
+     "lon": -3.699661,
+     "tipo": "Apartamento",
+     "distrito": "Tetuán",
+     "nota": 7.9,
+     "opiniones": 618
+    },
+    {
+     "id": "13831081",
+     "nombre": "HA Retiro Suites",
+     "url": "https://www.booking.com/hotel/es/ha-retiro-suites.html?aid=8132308&checkin=2027-06-29&checkout=2027-07-20&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-f3eab9e77f346f30",
+     "total_usd": 3017.68,
+     "lat": 40.413792,
+     "lon": -3.673894,
+     "tipo": "Apartamento",
+     "distrito": "Retiro",
+     "nota": 8.6,
+     "opiniones": 2464
+    },
+    {
+     "id": "6436486",
+     "nombre": "Acogedor estudio en Cuatro Caminos by beBalmy",
+     "url": "https://www.booking.com/hotel/es/acogedor-estudio-en-cuatro-caminos.html?aid=8132308&checkin=2027-06-29&checkout=2027-07-20&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-f3eab9e77f346f30",
+     "total_usd": 2811.79,
+     "lat": 40.448203,
+     "lon": -3.704149,
+     "tipo": "Apartamento",
+     "distrito": "Tetuán",
+     "nota": 7.9,
+     "opiniones": 92
+    },
+    {
+     "id": "17040382",
+     "nombre": "Tu Casa Bonita en Avenida de América",
+     "url": "https://www.booking.com/hotel/es/tu-casa-bonita-america-suites.html?aid=8132308&checkin=2027-06-29&checkout=2027-07-20&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-f3eab9e77f346f30",
+     "total_usd": 2641.38,
+     "lat": 40.44721,
+     "lon": -3.652357,
+     "tipo": "Apartamento",
+     "distrito": "Ciudad Lineal",
+     "nota": 8.1,
+     "opiniones": 508
+    },
+    {
+     "id": "17413204",
+     "nombre": "Chamberi 1 Luxury Studio",
+     "url": "https://www.booking.com/hotel/es/chamberi-1-luxury-studio.html?aid=8132308&checkin=2027-06-29&checkout=2027-07-20&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-f3eab9e77f346f30",
+     "total_usd": 2779.02,
+     "lat": 40.440611,
+     "lon": -3.694442,
+     "tipo": "Apartamento",
+     "distrito": "Chamberí",
+     "nota": 8.7,
+     "opiniones": 9
+    },
+    {
+     "id": "13714425",
+     "nombre": "Apartments Madrid Ifema-Aeropuerto",
+     "url": "https://www.booking.com/hotel/es/apartment-madrid-ifema-areopuerto.html?aid=8132308&checkin=2027-06-29&checkout=2027-07-20&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-f3eab9e77f346f30",
+     "total_usd": 3082.54,
+     "lat": 40.448336,
+     "lon": -3.576282,
+     "tipo": "Apartamento",
+     "distrito": "San Blas",
+     "nota": 9.2,
+     "opiniones": 91
+    },
+    {
+     "id": "90899",
+     "nombre": "Apartamentos G3 Galeon",
+     "url": "https://www.booking.com/hotel/es/quogaleon.html?aid=8132308&checkin=2027-06-29&checkout=2027-07-20&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-f3eab9e77f346f30",
+     "total_usd": 3278.77,
+     "lat": 40.458786,
+     "lon": -3.699269,
+     "tipo": "Apartahotel",
+     "distrito": "Tetuán",
+     "nota": 8.3,
+     "opiniones": 885
+    },
+    {
+     "id": "10607414",
+     "nombre": "Miosotis Suites",
+     "url": "https://www.booking.com/hotel/es/miosotis-suites-madrid.html?aid=8132308&checkin=2027-06-29&checkout=2027-07-20&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-f3eab9e77f346f30",
+     "total_usd": 3106.69,
+     "lat": 40.464642,
+     "lon": -3.699643,
+     "tipo": "Apartamento",
+     "distrito": "Tetuán",
+     "nota": 9,
+     "opiniones": 1555
+    },
+    {
+     "id": "11762674",
+     "nombre": "Apartamentos Cuerda Larga",
+     "url": "https://www.booking.com/hotel/es/apartamentos-cuerda-larga.html?aid=8132308&checkin=2027-06-29&checkout=2027-07-20&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-f3eab9e77f346f30",
+     "total_usd": 2921.69,
+     "lat": 40.748376,
+     "lon": -3.784489,
+     "tipo": "Apartamento",
+     "distrito": null,
+     "nota": 9.4,
+     "opiniones": 250
+    },
+    {
+     "id": "11497889",
+     "nombre": "Housing Simancas by SharingCo",
+     "url": "https://www.booking.com/hotel/es/simancas-por-sharingco.html?aid=8132308&checkin=2027-06-29&checkout=2027-07-20&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-f3eab9e77f346f30",
+     "total_usd": 2298.34,
+     "lat": 40.465478,
+     "lon": -3.695116,
+     "tipo": "Apartamento",
+     "distrito": "Tetuán",
+     "nota": 8,
+     "opiniones": 350
+    }
+   ]
+  },
+  {
+   "source": "expedia",
+   "checkin": "2027-06-08",
+   "checkout": "2027-06-29",
+   "ok": true,
+   "error": null,
+   "resultados": [
+    {
+     "id": "124963668",
+     "nombre": "Aluche City Suites",
+     "url": "https://www.expedia.com/.h124963668.Hotel-Information?chkin=2027-06-08&chkout=2027-06-29&rm1=a1:c15:c11&SEOCID=U.HOTEL.CLAUDEAI-MICROAPP&mcpRequestId=44baa82a-1301-43d5-b938-eb2c19ce1216",
+     "total_usd": 1748,
+     "lat": 40.396252,
+     "lon": -3.757039,
+     "tipo": null,
+     "distrito": null,
+     "nota": null,
+     "opiniones": 0
+    },
+    {
+     "id": "41516235",
+     "nombre": "Luxury apartment near Plaza Castilla, with a parking space.",
+     "url": "https://www.expedia.com/.h41516235.Hotel-Information?chkin=2027-06-08&chkout=2027-06-29&rm1=a1:c15:c11&SEOCID=U.HOTEL.CLAUDEAI-MICROAPP&mcpRequestId=44baa82a-1301-43d5-b938-eb2c19ce1216",
+     "total_usd": 2350,
+     "lat": 40.466833,
+     "lon": -3.695367,
+     "tipo": null,
+     "distrito": null,
+     "nota": 9.8,
+     "opiniones": 23
+    },
+    {
+     "id": "72403622",
+     "nombre": "21 Gumers Wifi Metro A/C—free street parking for families, friends, and couples.",
+     "url": "https://www.expedia.com/.h72403622.Hotel-Information?chkin=2027-06-08&chkout=2027-06-29&rm1=a1:c15:c11&SEOCID=U.HOTEL.CLAUDEAI-MICROAPP&mcpRequestId=44baa82a-1301-43d5-b938-eb2c19ce1216",
+     "total_usd": 2832,
+     "lat": 40.387612,
+     "lon": -3.711919,
+     "tipo": null,
+     "distrito": null,
+     "nota": 4.0,
+     "opiniones": 3
+    },
+    {
+     "id": "126578835",
+     "nombre": "Oceanview Paradise 2BR High-speed Wifi Office Walk to Beach Restaurants Costa Adeje",
+     "url": "https://www.expedia.com/.h126578835.Hotel-Information?chkin=2027-06-08&chkout=2027-06-29&rm1=a1:c15:c11&SEOCID=U.HOTEL.CLAUDEAI-MICROAPP&mcpRequestId=44baa82a-1301-43d5-b938-eb2c19ce1216",
+     "total_usd": 2879,
+     "lat": 40.463667,
+     "lon": -3.74922,
+     "tipo": null,
+     "distrito": null,
+     "nota": null,
+     "opiniones": 0
+    }
+   ]
+  },
+  {
+   "source": "expedia",
+   "checkin": "2027-06-15",
+   "checkout": "2027-07-06",
+   "ok": true,
+   "error": null,
+   "resultados": [
+    {
+     "id": "22733540",
+     "nombre": "Apartment in the city centre, Lavapiés",
+     "url": "https://www.expedia.com/.h22733540.Hotel-Information?chkin=2027-06-15&chkout=2027-07-06&rm1=a1:c15:c11&SEOCID=U.HOTEL.CLAUDEAI-MICROAPP&mcpRequestId=70016494-c455-4d81-b203-1e6f87ec96c7",
+     "total_usd": 1607,
+     "lat": 40.409558,
+     "lon": -3.700432,
+     "tipo": null,
+     "distrito": null,
+     "nota": null,
+     "opiniones": 0
+    },
+    {
+     "id": "124963668",
+     "nombre": "Aluche City Suites",
+     "url": "https://www.expedia.com/.h124963668.Hotel-Information?chkin=2027-06-15&chkout=2027-07-06&rm1=a1:c15:c11&SEOCID=U.HOTEL.CLAUDEAI-MICROAPP&mcpRequestId=70016494-c455-4d81-b203-1e6f87ec96c7",
+     "total_usd": 1748,
+     "lat": 40.396252,
+     "lon": -3.757039,
+     "tipo": null,
+     "distrito": null,
+     "nota": null,
+     "opiniones": 0
+    },
+    {
+     "id": "72403622",
+     "nombre": "21 Gumers Wifi Metro A/C—free street parking for families, friends, and couples.",
+     "url": "https://www.expedia.com/.h72403622.Hotel-Information?chkin=2027-06-15&chkout=2027-07-06&rm1=a1:c15:c11&SEOCID=U.HOTEL.CLAUDEAI-MICROAPP&mcpRequestId=70016494-c455-4d81-b203-1e6f87ec96c7",
+     "total_usd": 2832,
+     "lat": 40.387612,
+     "lon": -3.711919,
+     "tipo": null,
+     "distrito": null,
+     "nota": 4.0,
+     "opiniones": 3
+    },
+    {
+     "id": "126578835",
+     "nombre": "Oceanview Paradise 2BR High-speed Wifi Office Walk to Beach Restaurants Costa Adeje",
+     "url": "https://www.expedia.com/.h126578835.Hotel-Information?chkin=2027-06-15&chkout=2027-07-06&rm1=a1:c15:c11&SEOCID=U.HOTEL.CLAUDEAI-MICROAPP&mcpRequestId=70016494-c455-4d81-b203-1e6f87ec96c7",
+     "total_usd": 2879,
+     "lat": 40.463667,
+     "lon": -3.74922,
+     "tipo": null,
+     "distrito": null,
+     "nota": null,
+     "opiniones": 0
+    },
+    {
+     "id": "96451675",
+     "nombre": "GuestReady – Enjoy Madrid in comfort and style",
+     "url": "https://www.expedia.com/.h96451675.Hotel-Information?chkin=2027-06-15&chkout=2027-07-06&rm1=a1:c15:c11&SEOCID=U.HOTEL.CLAUDEAI-MICROAPP&mcpRequestId=70016494-c455-4d81-b203-1e6f87ec96c7",
+     "total_usd": 2948,
+     "lat": 40.437657,
+     "lon": -3.639381,
+     "tipo": null,
+     "distrito": null,
+     "nota": 9.4,
+     "opiniones": 22
+    }
+   ]
+  },
+  {
+   "source": "expedia",
+   "checkin": "2027-06-22",
+   "checkout": "2027-07-13",
+   "ok": true,
+   "error": null,
+   "resultados": [
+    {
+     "id": "22733540",
+     "nombre": "Apartment in the city centre, Lavapiés",
+     "url": "https://www.expedia.com/.h22733540.Hotel-Information?chkin=2027-06-22&chkout=2027-07-13&rm1=a1:c15:c11&SEOCID=U.HOTEL.CLAUDEAI-MICROAPP&mcpRequestId=7a2fa9a5-37ba-4818-b857-afaa51759e90",
+     "total_usd": 1607,
+     "lat": 40.409558,
+     "lon": -3.700432,
+     "tipo": null,
+     "distrito": null,
+     "nota": null,
+     "opiniones": 0
+    },
+    {
+     "id": "124963668",
+     "nombre": "Aluche City Suites",
+     "url": "https://www.expedia.com/.h124963668.Hotel-Information?chkin=2027-06-22&chkout=2027-07-13&rm1=a1:c15:c11&SEOCID=U.HOTEL.CLAUDEAI-MICROAPP&mcpRequestId=7a2fa9a5-37ba-4818-b857-afaa51759e90",
+     "total_usd": 1748,
+     "lat": 40.396252,
+     "lon": -3.757039,
+     "tipo": null,
+     "distrito": null,
+     "nota": null,
+     "opiniones": 0
+    },
+    {
+     "id": "72403622",
+     "nombre": "21 Gumers Wifi Metro A/C—free street parking for families, friends, and couples.",
+     "url": "https://www.expedia.com/.h72403622.Hotel-Information?chkin=2027-06-22&chkout=2027-07-13&rm1=a1:c15:c11&SEOCID=U.HOTEL.CLAUDEAI-MICROAPP&mcpRequestId=7a2fa9a5-37ba-4818-b857-afaa51759e90",
+     "total_usd": 2832,
+     "lat": 40.387612,
+     "lon": -3.711919,
+     "tipo": null,
+     "distrito": null,
+     "nota": 4.0,
+     "opiniones": 3
+    }
+   ]
+  },
+  {
+   "source": "expedia",
+   "checkin": "2027-06-29",
+   "checkout": "2027-07-20",
+   "ok": true,
+   "error": null,
+   "resultados": [
+    {
+     "id": "22733540",
+     "nombre": "Apartment in the city centre, Lavapiés",
+     "url": "https://www.expedia.com/.h22733540.Hotel-Information?chkin=2027-06-29&chkout=2027-07-20&rm1=a1:c15:c11&SEOCID=U.HOTEL.CLAUDEAI-MICROAPP&mcpRequestId=1b62301c-bfa1-411b-8c63-94cf72e4a4c6",
+     "total_usd": 1618,
+     "lat": 40.409558,
+     "lon": -3.700432,
+     "tipo": null,
+     "distrito": null,
+     "nota": null,
+     "opiniones": 0
+    },
+    {
+     "id": "124963668",
+     "nombre": "Aluche City Suites",
+     "url": "https://www.expedia.com/.h124963668.Hotel-Information?chkin=2027-06-29&chkout=2027-07-20&rm1=a1:c15:c11&SEOCID=U.HOTEL.CLAUDEAI-MICROAPP&mcpRequestId=1b62301c-bfa1-411b-8c63-94cf72e4a4c6",
+     "total_usd": 1760,
+     "lat": 40.396252,
+     "lon": -3.757039,
+     "tipo": null,
+     "distrito": null,
+     "nota": null,
+     "opiniones": 0
+    },
+    {
+     "id": "72403622",
+     "nombre": "21 Gumers Wifi Metro A/C—free street parking for families, friends, and couples.",
+     "url": "https://www.expedia.com/.h72403622.Hotel-Information?chkin=2027-06-29&chkout=2027-07-20&rm1=a1:c15:c11&SEOCID=U.HOTEL.CLAUDEAI-MICROAPP&mcpRequestId=1b62301c-bfa1-411b-8c63-94cf72e4a4c6",
+     "total_usd": 2852,
+     "lat": 40.387612,
+     "lon": -3.711919,
+     "tipo": null,
+     "distrito": null,
+     "nota": 4.0,
+     "opiniones": 3
+    }
+   ]
+  }
+ ],
+ "verificaciones": [
+  {
+   "id": "17143994",
+   "checkin": "2027-07-13",
+   "checkout": "2027-07-31",
+   "dormitorios": 2,
+   "evidencia": "El apartamento tiene 2 dormitorios, 1 baño, ropa de cama, toallas, TV de pantalla plana, cocina totalmente equipada y terraza con vistas a la ciudad.",
+   "licencia": null,
+   "habitaciones": [
+    {
+     "nombre": "Apartamento de 2 dormitorios",
+     "m2": 45,
+     "ocupacion_max": 4,
+     "sofa_cama": false,
+     "tarifas": [
+      {
+       "precio_total": 1850.51,
+       "moneda": "USD",
+       "cancelacion": "free_cancellation",
+       "url": "https://www.booking.com/hotel/es/a-2-min-del-parque-madrid-rio-terraza-relax-y-vistas.html?aid=8132308&checkin=2027-07-13&checkout=2027-07-31&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-3492da46cfa8e32c&highlighted_blocks=1714399401_443166963_4_0_0"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "16980547",
+   "checkin": "2027-07-13",
+   "checkout": "2027-07-31",
+   "dormitorios": null,
+   "evidencia": null,
+   "licencia": null,
+   "habitaciones": [
+    {
+     "nombre": "Apartamento de 2 dormitorios",
+     "m2": 60,
+     "ocupacion_max": 4,
+     "sofa_cama": false,
+     "tarifas": [
+      {
+       "precio_total": 3711.7,
+       "moneda": "USD",
+       "cancelacion": "free_cancellation",
+       "url": "https://www.booking.com/hotel/es/villa-clara-pozuelo-de-alarcon.html?aid=8132308&checkin=2027-07-13&checkout=2027-07-31&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-db5ce11eecb4bf0c&highlighted_blocks=1698054701_442572015_4_0_0_1637902"
+      },
+      {
+       "precio_total": 3349.13,
+       "moneda": "USD",
+       "cancelacion": "free_cancellation",
+       "url": "https://www.booking.com/hotel/es/villa-clara-pozuelo-de-alarcon.html?aid=8132308&checkin=2027-07-13&checkout=2027-07-31&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-db5ce11eecb4bf0c&highlighted_blocks=1698054701_442572015_3_0_0_1637902"
+      },
+      {
+       "precio_total": 3167.75,
+       "moneda": "USD",
+       "cancelacion": "free_cancellation",
+       "url": "https://www.booking.com/hotel/es/villa-clara-pozuelo-de-alarcon.html?aid=8132308&checkin=2027-07-13&checkout=2027-07-31&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-db5ce11eecb4bf0c&highlighted_blocks=1698054701_442572015_2_0_0_1637902"
+      },
+      {
+       "precio_total": 2986.55,
+       "moneda": "USD",
+       "cancelacion": "free_cancellation",
+       "url": "https://www.booking.com/hotel/es/villa-clara-pozuelo-de-alarcon.html?aid=8132308&checkin=2027-07-13&checkout=2027-07-31&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-db5ce11eecb4bf0c&highlighted_blocks=1698054701_442572015_1_0_0_1637902"
+      },
+      {
+       "precio_total": 2612.02,
+       "moneda": "USD",
+       "cancelacion": "free_cancellation",
+       "url": "https://www.booking.com/hotel/es/villa-clara-pozuelo-de-alarcon.html?aid=8132308&checkin=2027-07-13&checkout=2027-07-31&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-db5ce11eecb4bf0c&highlighted_blocks=1698054701_442572015_2_0_0"
+      },
+      {
+       "precio_total": 3215.27,
+       "moneda": "USD",
+       "cancelacion": "free_cancellation",
+       "url": "https://www.booking.com/hotel/es/villa-clara-pozuelo-de-alarcon.html?aid=8132308&checkin=2027-07-13&checkout=2027-07-31&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-db5ce11eecb4bf0c&highlighted_blocks=1698054701_442572015_4_0_0"
+      },
+      {
+       "precio_total": 2913.56,
+       "moneda": "USD",
+       "cancelacion": "free_cancellation",
+       "url": "https://www.booking.com/hotel/es/villa-clara-pozuelo-de-alarcon.html?aid=8132308&checkin=2027-07-13&checkout=2027-07-31&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-db5ce11eecb4bf0c&highlighted_blocks=1698054701_442572015_3_0_0"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "2390787",
+   "checkin": "2027-06-29",
+   "checkout": "2027-07-17",
+   "dormitorios": 2,
+   "evidencia": "Este apartamento con aire acondicionado consta de 2 dormitorios, una sala de estar, una cocina totalmente equipada con nevera y cafetera, y 1 baño con ducha y artículos de aseo gratuitos.",
+   "licencia": null,
+   "habitaciones": []
+  },
+  {
+   "id": "4047437",
+   "checkin": "2027-06-29",
+   "checkout": "2027-07-20",
+   "dormitorios": null,
+   "evidencia": null,
+   "licencia": null,
+   "habitaciones": [
+    {
+     "nombre": "Apartamento de 1 dormitorio",
+     "m2": 40,
+     "ocupacion_max": 3,
+     "sofa_cama": true,
+     "tarifas": [
+      {
+       "precio_total": 2799.45,
+       "moneda": "USD",
+       "cancelacion": "free_cancellation",
+       "url": "https://www.booking.com/hotel/es/miosotis13-madrid.html?aid=8132308&checkin=2027-06-29&checkout=2027-07-20&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-b5e72704df09f040&highlighted_blocks=404743704_417255185_2_0_0"
+      },
+      {
+       "precio_total": 3305.19,
+       "moneda": "USD",
+       "cancelacion": "free_cancellation",
+       "url": "https://www.booking.com/hotel/es/miosotis13-madrid.html?aid=8132308&checkin=2027-06-29&checkout=2027-07-20&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-b5e72704df09f040&highlighted_blocks=404743704_417255185_3_0_0"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "15003999",
+   "checkin": "2027-06-15",
+   "checkout": "2027-07-06",
+   "dormitorios": null,
+   "evidencia": null,
+   "licencia": null,
+   "habitaciones": [
+    {
+     "nombre": "Apartamento",
+     "m2": 54,
+     "ocupacion_max": 4,
+     "sofa_cama": false,
+     "tarifas": [
+      {
+       "precio_total": 4248.82,
+       "moneda": "USD",
+       "cancelacion": "free_cancellation",
+       "url": "https://www.booking.com/hotel/es/bernabeu-industrial-suites-alquiler-temporal.html?aid=8132308&checkin=2027-06-15&checkout=2027-07-06&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-848937dcbe7f1a64&highlighted_blocks=1500399901_450071225_4_0_0"
+      },
+      {
+       "precio_total": 3623.88,
+       "moneda": "USD",
+       "cancelacion": "non_refundable",
+       "url": "https://www.booking.com/hotel/es/bernabeu-industrial-suites-alquiler-temporal.html?aid=8132308&checkin=2027-06-15&checkout=2027-07-06&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-848937dcbe7f1a64&highlighted_blocks=1500399901_421708435_4_0_0"
+      }
+     ]
+    },
+    {
+     "nombre": "Apartamento Dúplex",
+     "m2": 45,
+     "ocupacion_max": 4,
+     "sofa_cama": false,
+     "tarifas": [
+      {
+       "precio_total": 4297.37,
+       "moneda": "USD",
+       "cancelacion": "free_cancellation",
+       "url": "https://www.booking.com/hotel/es/bernabeu-industrial-suites-alquiler-temporal.html?aid=8132308&checkin=2027-06-15&checkout=2027-07-06&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-848937dcbe7f1a64&highlighted_blocks=1500399904_450071225_4_0_0"
+      },
+      {
+       "precio_total": 3665.12,
+       "moneda": "USD",
+       "cancelacion": "non_refundable",
+       "url": "https://www.booking.com/hotel/es/bernabeu-industrial-suites-alquiler-temporal.html?aid=8132308&checkin=2027-06-15&checkout=2027-07-06&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-848937dcbe7f1a64&highlighted_blocks=1500399904_421708435_4_0_0"
+      }
+     ]
+    },
+    {
+     "nombre": "Apartamento Deluxe",
+     "m2": 54,
+     "ocupacion_max": 4,
+     "sofa_cama": false,
+     "tarifas": [
+      {
+       "precio_total": 4548.22,
+       "moneda": "USD",
+       "cancelacion": "free_cancellation",
+       "url": "https://www.booking.com/hotel/es/bernabeu-industrial-suites-alquiler-temporal.html?aid=8132308&checkin=2027-06-15&checkout=2027-07-06&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-848937dcbe7f1a64&highlighted_blocks=1500399903_450071225_4_0_0"
+      },
+      {
+       "precio_total": 3878.36,
+       "moneda": "USD",
+       "cancelacion": "non_refundable",
+       "url": "https://www.booking.com/hotel/es/bernabeu-industrial-suites-alquiler-temporal.html?aid=8132308&checkin=2027-06-15&checkout=2027-07-06&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-848937dcbe7f1a64&highlighted_blocks=1500399903_421708435_4_0_0"
+      }
+     ]
+    },
+    {
+     "nombre": "Apartamento Clásico ",
+     "m2": 54,
+     "ocupacion_max": 4,
+     "sofa_cama": false,
+     "tarifas": [
+      {
+       "precio_total": 5154.21,
+       "moneda": "USD",
+       "cancelacion": "free_cancellation",
+       "url": "https://www.booking.com/hotel/es/bernabeu-industrial-suites-alquiler-temporal.html?aid=8132308&checkin=2027-06-15&checkout=2027-07-06&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-848937dcbe7f1a64&highlighted_blocks=1500399902_450071225_4_0_0"
+      },
+      {
+       "precio_total": 4393.43,
+       "moneda": "USD",
+       "cancelacion": "non_refundable",
+       "url": "https://www.booking.com/hotel/es/bernabeu-industrial-suites-alquiler-temporal.html?aid=8132308&checkin=2027-06-15&checkout=2027-07-06&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-848937dcbe7f1a64&highlighted_blocks=1500399902_421708435_4_0_0"
+      }
+     ]
+    },
+    {
+     "nombre": "Loft",
+     "m2": 54,
+     "ocupacion_max": 4,
+     "sofa_cama": false,
+     "tarifas": [
+      {
+       "precio_total": 4091.56,
+       "moneda": "USD",
+       "cancelacion": "non_refundable",
+       "url": "https://www.booking.com/hotel/es/bernabeu-industrial-suites-alquiler-temporal.html?aid=8132308&checkin=2027-06-15&checkout=2027-07-06&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-848937dcbe7f1a64&highlighted_blocks=1500399905_421708435_4_0_0"
+      },
+      {
+       "precio_total": 4799.06,
+       "moneda": "USD",
+       "cancelacion": "free_cancellation",
+       "url": "https://www.booking.com/hotel/es/bernabeu-industrial-suites-alquiler-temporal.html?aid=8132308&checkin=2027-06-15&checkout=2027-07-06&no_rooms=1&group_adults=1&group_children=2&age=15&age=11&selected_currency=USD&label=mcp_rid-848937dcbe7f1a64&highlighted_blocks=1500399905_450071225_4_0_0"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
